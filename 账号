@@ -1,0 +1,13 @@
+
+
+
+前台首页：
+http://localhost:8081
+
+前台登录
+http://localhost:8081/#/login
+18713790195  123456
+
+后台登录
+http://localhost:8081/#/login-admin
+admin 123456
