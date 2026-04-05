@@ -25,10 +25,8 @@ public class WebMvcConfig implements WebMvcConfigurer {
     @Override
     public void addInterceptors(InterceptorRegistry registry) {
         registry.addInterceptor(new LogCostInterceptor()).addPathPatterns("/**");
-        System.out.println("411");
         System.out.println("5");
         System.out.println("6");
-        System.out.println("7");
-        System.out.println("8");
+
     }
 }
