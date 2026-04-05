@@ -9,7 +9,7 @@ public class ServerApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(ServerApplication.class, args);
-        System.out.println("1.2");
+        System.out.println("1.3");
         System.out.println("2.");
         System.out.println("3");
 
