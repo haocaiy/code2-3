@@ -26,7 +26,7 @@ public class WebMvcConfig implements WebMvcConfigurer {
     public void addInterceptors(InterceptorRegistry registry) {
         registry.addInterceptor(new LogCostInterceptor()).addPathPatterns("/**");
         System.out.println("5.0");
-        System.out.println("6.0");
+        System.out.println("6.1");
 
     }
 }
